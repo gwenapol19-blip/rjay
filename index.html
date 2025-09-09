@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio</title>
+
+  <!-- Font Awesome CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="logo"><i class="fas fa-laptop-code"></i> My<span>Site</span></div>
+    <nav class="navbar">
+      <a href="#home" class="active">Home</a>
+      <a href="#services">Services</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+
+    </nav>
+    <a href="#contact" class="contact-btn">Let's Talk</a>
+  </header>
+
+  <!-- Home Section -->
+  <section class="home" id="home">
+    <div class="home-content">
+      <h3>Hello, I'm</h3>
+      <h1>Roey jay</h1>
+      <p>I'm a full-stack developer with experience in building responsive and scalable web applications.</p>
+      <div class="btn-box">
+        <a href="#contact" class="btn btn-1">Hire Me</a>
+        <a href="" class="btn btn-2" download>Download CV</a>
+      </div>
+    </div>
+    <div class="img-box">
+      <img src="51646b01-e2a7-401b-88f6-d3c4861f2109.jfif" alt="Roey jay">
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="services" id="services">
+    <h2 class="heading">Services</h2>
+    <div class="service-box">
+      <div class="service">
+        <i class="fas fa-code"></i>
+        <h3>Web Development</h3>
+        <p>I create responsive websites using HTML, CSS, JavaScript, and modern frameworks.</p>
+      </div>
+      <div class="service">
+        <i class="fas fa-paint-brush"></i>
+        <h3>UI/UX Design</h3>
+        <p>Beautiful, intuitive interfaces that focus on user experience and accessibility.</p>
+      </div>
+      <div class="service">
+        <i class="fas fa-database"></i>
+        <h3>Backend Development</h3>
+        <p>Building secure and efficient server-side applications using Node.js, SQL, and more.</p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Contact Section -->
+  <section class="contact-form" id="contact">
+    <h2 class="contact-me">Contact <span>Me</span></h2>
+    <form action="#" method="post">
+      <div class="input-box">
+        <input type="text" name="full-name" placeholder="Full Name" required />
+        <input type="email" name="email" placeholder="Email" required />
+      </div>
+      <div class="input-box">
+        <input type="tel" name="phone" placeholder="Phone Number" />
+        <input type="text" name="subject" placeholder="Subject" />
+      </div>
+      <textarea name="message" cols="30" rows="10" placeholder="Your Message" required></textarea>
+      <input type="submit" value="Send Message" class="btn btn-1" />
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="social">
+      <a href="#"><i class="fab fa-twitter"></i></a>
+      <a href="#"><i class="fab fa-github"></i></a>
+      <a href="#"><i class="fab fa-linkedin-in"></i></a>
+    </div>
+    <ul class="footer-links">
+      <li><a href="#">Privacy Policy</a></li>
+      <li><a href="#">Terms</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <p>&copy; 2025 Roey jay . All right reserved</p>
+  </footer>
+
+</body>
+</html>
